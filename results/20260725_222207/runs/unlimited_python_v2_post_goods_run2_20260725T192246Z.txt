@@ -1,0 +1,73 @@
+timestamp: 2026-07-25T19:22:46.092197+00:00
+language: python_v2
+mode: unlimited
+endpoint: POST /goods
+kind: run2
+ab_command: ab -t 10 -c 100 -k -p /home/user/pet/language-perf-check/bench/payloads/create_good.json -T application/json http://127.0.0.1:8000/goods
+ab_params: -t 10 -c 100 -k
+rps: 5833.34
+exit_code: 0
+rps_line: Requests per second:    5833.34
+
+--- stdout ---
+This is ApacheBench, Version 2.3 <$Revision: 1879490 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        granian
+Server Hostname:        127.0.0.1
+Server Port:            8000
+
+Document Path:          /goods
+Document Length:        2 bytes
+
+Concurrency Level:      100
+Time taken for tests:   8.571 seconds
+Complete requests:      50000
+Failed requests:        0
+Keep-Alive requests:    50000
+Total transferred:      8200000 bytes
+Total body sent:        11400000
+HTML transferred:       100000 bytes
+Requests per second:    5833.34 [#/sec] (mean)
+Time per request:       17.143 [ms] (mean)
+Time per request:       0.171 [ms] (mean, across all concurrent requests)
+Transfer rate:          934.25 [Kbytes/sec] received
+                        1298.83 kb/s sent
+                        2233.08 kb/s total
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.0      0       1
+Processing:     6   17   5.2     16      47
+Waiting:        6   17   5.2     16      47
+Total:          6   17   5.3     16      47
+
+Percentage of the requests served within a certain time (ms)
+  50%     16
+  66%     17
+  75%     17
+  80%     19
+  90%     24
+  95%     27
+  98%     35
+  99%     36
+ 100%     47 (longest request)
+
+
+--- stderr ---
+Completed 5000 requests
+Completed 10000 requests
+Completed 15000 requests
+Completed 20000 requests
+Completed 25000 requests
+Completed 30000 requests
+Completed 35000 requests
+Completed 40000 requests
+Completed 45000 requests
+Completed 50000 requests
+Finished 50000 requests
+

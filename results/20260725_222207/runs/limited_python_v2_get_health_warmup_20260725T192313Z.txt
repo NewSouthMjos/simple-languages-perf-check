@@ -1,0 +1,66 @@
+timestamp: 2026-07-25T19:23:13.240751+00:00
+language: python_v2
+mode: limited
+endpoint: GET /health
+kind: warmup
+ab_command: ab -t 2 -c 100 -k http://127.0.0.1:8000/health
+ab_params: -t 2 -c 100 -k
+rps: 16923.32
+exit_code: 0
+rps_line: Requests per second:    16923.32
+
+--- stdout ---
+This is ApacheBench, Version 2.3 <$Revision: 1879490 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        granian
+Server Hostname:        127.0.0.1
+Server Port:            8000
+
+Document Path:          /health
+Document Length:        2 bytes
+
+Concurrency Level:      100
+Time taken for tests:   2.036 seconds
+Complete requests:      34461
+Failed requests:        0
+Keep-Alive requests:    34461
+Total transferred:      5479299 bytes
+HTML transferred:       68922 bytes
+Requests per second:    16923.32 [#/sec] (mean)
+Time per request:       5.909 [ms] (mean)
+Time per request:       0.059 [ms] (mean, across all concurrent requests)
+Transfer rate:          2627.74 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       2
+Processing:     1    6  10.9      3     148
+Waiting:        1    6  10.9      3     148
+Total:          1    6  11.0      3     149
+
+Percentage of the requests served within a certain time (ms)
+  50%      3
+  66%      4
+  75%      4
+  80%      4
+  90%      6
+  95%     42
+  98%     46
+  99%     48
+ 100%    149 (longest request)
+
+
+--- stderr ---
+Completed 5000 requests
+Completed 10000 requests
+Completed 15000 requests
+Completed 20000 requests
+Completed 25000 requests
+Completed 30000 requests
+Finished 34461 requests
+

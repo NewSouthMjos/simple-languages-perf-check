@@ -1,0 +1,5 @@
+language,mode,endpoint,run1,run2,run3,avg
+python_v2,unlimited,GET /health,33503.69,32952.27,32937.27,33131.08
+python_v2,unlimited,POST /goods,4579.22,5833.34,6535.48,5649.35
+python_v2,limited,GET /health,20688.84,20037.21,19797.12,20174.39
+python_v2,limited,POST /goods,5347.63,4583.85,5521.81,5151.10

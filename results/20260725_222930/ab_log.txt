@@ -1,0 +1,931 @@
+
+===== 2026-07-25T19:29:45.024396+00:00 unlimited/python GET /health warmup =====
+cmd: ab -t 2 -c 100 -k http://127.0.0.1:8000/health
+rps: 4408.94
+file: results/20260725_222930/runs/unlimited_python_get_health_warmup_20260725T192945Z.txt
+Requests per second:    4408.94
+This is ApacheBench, Version 2.3 <$Revision: 1879490 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        uvicorn
+Server Hostname:        127.0.0.1
+Server Port:            8000
+
+Document Path:          /health
+Document Length:        2 bytes
+
+Concurrency Level:      100
+Time taken for tests:   2.000 seconds
+Complete requests:      8818
+Failed requests:        0
+Keep-Alive requests:    0
+Total transferred:      1190430 bytes
+HTML transferred:       17636 bytes
+Requests per second:    4408.94 [#/sec] (mean)
+Time per request:       22.681 [ms] (mean)
+Time per request:       0.227 [ms] (mean, across all concurrent requests)
+Transfer rate:          581.26 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     2   22   6.6     21     118
+Waiting:        1   22   6.6     21     117
+Total:          2   23   6.6     21     118
+
+Percentage of the requests served within a certain time (ms)
+  50%     21
+  66%     22
+  75%     22
+  80%     23
+  90%     24
+  95%     29
+  98%     48
+  99%     65
+ 100%    118 (longest request)
+
+--- stderr ---
+Completed 5000 requests
+Finished 8818 requests
+
+
+===== 2026-07-25T19:29:55.047720+00:00 unlimited/python GET /health run1 =====
+cmd: ab -t 10 -c 100 -k http://127.0.0.1:8000/health
+rps: 3737.81
+file: results/20260725_222930/runs/unlimited_python_get_health_run1_20260725T192955Z.txt
+Requests per second:    3737.81
+This is ApacheBench, Version 2.3 <$Revision: 1879490 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        uvicorn
+Server Hostname:        127.0.0.1
+Server Port:            8000
+
+Document Path:          /health
+Document Length:        2 bytes
+
+Concurrency Level:      100
+Time taken for tests:   10.000 seconds
+Complete requests:      37379
+Failed requests:        0
+Keep-Alive requests:    0
+Total transferred:      5046165 bytes
+HTML transferred:       74758 bytes
+Requests per second:    3737.81 [#/sec] (mean)
+Time per request:       26.754 [ms] (mean)
+Time per request:       0.268 [ms] (mean, across all concurrent requests)
+Transfer rate:          492.78 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       3
+Processing:     9   27  57.1     23    1133
+Waiting:        9   27  57.1     23    1132
+Total:          9   27  57.1     23    1133
+
+Percentage of the requests served within a certain time (ms)
+  50%     23
+  66%     24
+  75%     24
+  80%     25
+  90%     27
+  95%     29
+  98%     31
+  99%     35
+ 100%   1133 (longest request)
+
+--- stderr ---
+Completed 5000 requests
+Completed 10000 requests
+Completed 15000 requests
+Completed 20000 requests
+Completed 25000 requests
+Completed 30000 requests
+Completed 35000 requests
+Finished 37379 requests
+
+
+===== 2026-07-25T19:30:05.075373+00:00 unlimited/python GET /health run2 =====
+cmd: ab -t 10 -c 100 -k http://127.0.0.1:8000/health
+rps: 4259.89
+file: results/20260725_222930/runs/unlimited_python_get_health_run2_20260725T193005Z.txt
+Requests per second:    4259.89
+This is ApacheBench, Version 2.3 <$Revision: 1879490 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        uvicorn
+Server Hostname:        127.0.0.1
+Server Port:            8000
+
+Document Path:          /health
+Document Length:        2 bytes
+
+Concurrency Level:      100
+Time taken for tests:   10.000 seconds
+Complete requests:      42599
+Failed requests:        0
+Keep-Alive requests:    0
+Total transferred:      5750865 bytes
+HTML transferred:       85198 bytes
+Requests per second:    4259.89 [#/sec] (mean)
+Time per request:       23.475 [ms] (mean)
+Time per request:       0.235 [ms] (mean, across all concurrent requests)
+Transfer rate:          561.61 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       2
+Processing:     1   23   2.6     23      37
+Waiting:        1   23   2.6     23      36
+Total:          3   23   2.5     23      37
+
+Percentage of the requests served within a certain time (ms)
+  50%     23
+  66%     24
+  75%     24
+  80%     25
+  90%     26
+  95%     29
+  98%     31
+  99%     33
+ 100%     37 (longest request)
+
+--- stderr ---
+Completed 5000 requests
+Completed 10000 requests
+Completed 15000 requests
+Completed 20000 requests
+Completed 25000 requests
+Completed 30000 requests
+Completed 35000 requests
+Completed 40000 requests
+Finished 42599 requests
+
+
+===== 2026-07-25T19:30:15.099202+00:00 unlimited/python GET /health run3 =====
+cmd: ab -t 10 -c 100 -k http://127.0.0.1:8000/health
+rps: 4172.85
+file: results/20260725_222930/runs/unlimited_python_get_health_run3_20260725T193015Z.txt
+Requests per second:    4172.85
+This is ApacheBench, Version 2.3 <$Revision: 1879490 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        uvicorn
+Server Hostname:        127.0.0.1
+Server Port:            8000
+
+Document Path:          /health
+Document Length:        2 bytes
+
+Concurrency Level:      100
+Time taken for tests:   10.000 seconds
+Complete requests:      41729
+Failed requests:        0
+Keep-Alive requests:    0
+Total transferred:      5633415 bytes
+HTML transferred:       83458 bytes
+Requests per second:    4172.85 [#/sec] (mean)
+Time per request:       23.964 [ms] (mean)
+Time per request:       0.240 [ms] (mean, across all concurrent requests)
+Transfer rate:          550.13 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       2
+Processing:     2   24   2.6     23      34
+Waiting:        1   24   2.6     23      34
+Total:          4   24   2.6     23      34
+
+Percentage of the requests served within a certain time (ms)
+  50%     23
+  66%     24
+  75%     25
+  80%     26
+  90%     28
+  95%     29
+  98%     31
+  99%     32
+ 100%     34 (longest request)
+
+--- stderr ---
+Completed 5000 requests
+Completed 10000 requests
+Completed 15000 requests
+Completed 20000 requests
+Completed 25000 requests
+Completed 30000 requests
+Completed 35000 requests
+Completed 40000 requests
+Finished 41729 requests
+
+
+===== 2026-07-25T19:30:18.085139+00:00 unlimited/python POST /goods warmup =====
+cmd: ab -t 2 -c 100 -k -p /home/user/pet/language-perf-check/bench/payloads/create_good.json -T application/json http://127.0.0.1:8000/goods
+rps: 643.55
+file: results/20260725_222930/runs/unlimited_python_post_goods_warmup_20260725T193018Z.txt
+Requests per second:    643.55
+This is ApacheBench, Version 2.3 <$Revision: 1879490 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        uvicorn
+Server Hostname:        127.0.0.1
+Server Port:            8000
+
+Document Path:          /goods
+Document Length:        2 bytes
+
+Concurrency Level:      100
+Time taken for tests:   2.001 seconds
+Complete requests:      1288
+Failed requests:        0
+Keep-Alive requests:    0
+Total transferred:      180320 bytes
+Total body sent:        316236
+HTML transferred:       2576 bytes
+Requests per second:    643.55 [#/sec] (mean)
+Time per request:       155.389 [ms] (mean)
+Time per request:       1.554 [ms] (mean, across all concurrent requests)
+Transfer rate:          87.98 [Kbytes/sec] received
+                        154.30 kb/s sent
+                        242.29 kb/s total
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.3      0       1
+Processing:    27  150 241.2     81    1005
+Waiting:       25  150 239.9     81    1005
+Total:         27  150 241.5     81    1005
+
+Percentage of the requests served within a certain time (ms)
+  50%     81
+  66%     84
+  75%     88
+  80%     91
+  90%     97
+  95%    978
+  98%    988
+  99%    998
+ 100%   1005 (longest request)
+
+--- stderr ---
+Finished 1288 requests
+
+
+===== 2026-07-25T19:30:28.686722+00:00 unlimited/python POST /goods run1 =====
+cmd: ab -t 10 -c 100 -k -p /home/user/pet/language-perf-check/bench/payloads/create_good.json -T application/json http://127.0.0.1:8000/goods
+rps: 971.49
+file: results/20260725_222930/runs/unlimited_python_post_goods_run1_20260725T193028Z.txt
+Requests per second:    971.49
+This is ApacheBench, Version 2.3 <$Revision: 1879490 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        uvicorn
+Server Hostname:        127.0.0.1
+Server Port:            8000
+
+Document Path:          /goods
+Document Length:        2 bytes
+
+Concurrency Level:      100
+Time taken for tests:   10.000 seconds
+Complete requests:      9715
+Failed requests:        0
+Keep-Alive requests:    0
+Total transferred:      1360100 bytes
+Total body sent:        2237592
+HTML transferred:       19430 bytes
+Requests per second:    971.49 [#/sec] (mean)
+Time per request:       102.934 [ms] (mean)
+Time per request:       1.029 [ms] (mean, across all concurrent requests)
+Transfer rate:          132.82 [Kbytes/sec] received
+                        218.51 kb/s sent
+                        351.33 kb/s total
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     5  102 120.3     84    1180
+Waiting:        3  102 119.3     84    1180
+Total:          5  102 120.4     84    1180
+
+Percentage of the requests served within a certain time (ms)
+  50%     84
+  66%     87
+  75%     89
+  80%     91
+  90%    101
+  95%    109
+  98%    561
+  99%   1167
+ 100%   1180 (longest request)
+
+--- stderr ---
+Completed 5000 requests
+Finished 9715 requests
+
+
+===== 2026-07-25T19:30:39.210811+00:00 unlimited/python POST /goods run2 =====
+cmd: ab -t 10 -c 100 -k -p /home/user/pet/language-perf-check/bench/payloads/create_good.json -T application/json http://127.0.0.1:8000/goods
+rps: 1148.35
+file: results/20260725_222930/runs/unlimited_python_post_goods_run2_20260725T193039Z.txt
+Requests per second:    1148.35
+This is ApacheBench, Version 2.3 <$Revision: 1879490 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        uvicorn
+Server Hostname:        127.0.0.1
+Server Port:            8000
+
+Document Path:          /goods
+Document Length:        2 bytes
+
+Concurrency Level:      100
+Time taken for tests:   10.000 seconds
+Complete requests:      11484
+Failed requests:        0
+Keep-Alive requests:    0
+Total transferred:      1607760 bytes
+Total body sent:        2640924
+HTML transferred:       22968 bytes
+Requests per second:    1148.35 [#/sec] (mean)
+Time per request:       87.081 [ms] (mean)
+Time per request:       0.871 [ms] (mean, across all concurrent requests)
+Transfer rate:          157.00 [Kbytes/sec] received
+                        257.89 kb/s sent
+                        414.89 kb/s total
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     5   87  11.4     84     136
+Waiting:        4   86  11.4     83     136
+Total:          5   87  11.4     84     136
+
+Percentage of the requests served within a certain time (ms)
+  50%     84
+  66%     86
+  75%     88
+  80%     90
+  90%     99
+  95%    114
+  98%    124
+  99%    128
+ 100%    136 (longest request)
+
+--- stderr ---
+Completed 5000 requests
+Completed 10000 requests
+Finished 11484 requests
+
+
+===== 2026-07-25T19:30:49.758409+00:00 unlimited/python POST /goods run3 =====
+cmd: ab -t 10 -c 100 -k -p /home/user/pet/language-perf-check/bench/payloads/create_good.json -T application/json http://127.0.0.1:8000/goods
+rps: 1150.7
+file: results/20260725_222930/runs/unlimited_python_post_goods_run3_20260725T193049Z.txt
+Requests per second:    1150.70
+This is ApacheBench, Version 2.3 <$Revision: 1879490 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        uvicorn
+Server Hostname:        127.0.0.1
+Server Port:            8000
+
+Document Path:          /goods
+Document Length:        2 bytes
+
+Concurrency Level:      100
+Time taken for tests:   10.003 seconds
+Complete requests:      11511
+Failed requests:        0
+Keep-Alive requests:    0
+Total transferred:      1611540 bytes
+Total body sent:        2647080
+HTML transferred:       23022 bytes
+Requests per second:    1150.70 [#/sec] (mean)
+Time per request:       86.904 [ms] (mean)
+Time per request:       0.869 [ms] (mean, across all concurrent requests)
+Transfer rate:          157.32 [Kbytes/sec] received
+                        258.41 kb/s sent
+                        415.74 kb/s total
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     5   86  10.2     84     137
+Waiting:        4   86  10.2     84     137
+Total:          5   86  10.2     84     137
+
+Percentage of the requests served within a certain time (ms)
+  50%     84
+  66%     86
+  75%     88
+  80%     90
+  90%     97
+  95%    109
+  98%    118
+  99%    122
+ 100%    137 (longest request)
+
+--- stderr ---
+Completed 5000 requests
+Completed 10000 requests
+Finished 11511 requests
+
+
+===== 2026-07-25T19:31:05.825566+00:00 limited/python GET /health warmup =====
+cmd: ab -t 2 -c 100 -k http://127.0.0.1:8000/health
+rps: 4023.74
+file: results/20260725_222930/runs/limited_python_get_health_warmup_20260725T193105Z.txt
+Requests per second:    4023.74
+This is ApacheBench, Version 2.3 <$Revision: 1879490 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        uvicorn
+Server Hostname:        127.0.0.1
+Server Port:            8000
+
+Document Path:          /health
+Document Length:        2 bytes
+
+Concurrency Level:      100
+Time taken for tests:   2.003 seconds
+Complete requests:      8059
+Failed requests:        0
+Keep-Alive requests:    0
+Total transferred:      1087965 bytes
+HTML transferred:       16118 bytes
+Requests per second:    4023.74 [#/sec] (mean)
+Time per request:       24.852 [ms] (mean)
+Time per request:       0.249 [ms] (mean, across all concurrent requests)
+Transfer rate:          530.47 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.2      0       2
+Processing:     2   25   8.6     23     115
+Waiting:        1   24   8.5     23     114
+Total:          2   25   8.7     23     115
+
+Percentage of the requests served within a certain time (ms)
+  50%     23
+  66%     25
+  75%     26
+  80%     27
+  90%     28
+  95%     31
+  98%     34
+  99%     71
+ 100%    115 (longest request)
+
+--- stderr ---
+Completed 5000 requests
+Finished 8059 requests
+
+
+===== 2026-07-25T19:31:15.849814+00:00 limited/python GET /health run1 =====
+cmd: ab -t 10 -c 100 -k http://127.0.0.1:8000/health
+rps: 4082.8
+file: results/20260725_222930/runs/limited_python_get_health_run1_20260725T193115Z.txt
+Requests per second:    4082.80
+This is ApacheBench, Version 2.3 <$Revision: 1879490 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        uvicorn
+Server Hostname:        127.0.0.1
+Server Port:            8000
+
+Document Path:          /health
+Document Length:        2 bytes
+
+Concurrency Level:      100
+Time taken for tests:   10.000 seconds
+Complete requests:      40828
+Failed requests:        0
+Keep-Alive requests:    0
+Total transferred:      5511780 bytes
+HTML transferred:       81656 bytes
+Requests per second:    4082.80 [#/sec] (mean)
+Time per request:       24.493 [ms] (mean)
+Time per request:       0.245 [ms] (mean, across all concurrent requests)
+Transfer rate:          538.26 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       2
+Processing:     8   24   3.7     23      46
+Waiting:        8   24   3.7     23      46
+Total:          8   24   3.7     23      47
+
+Percentage of the requests served within a certain time (ms)
+  50%     23
+  66%     25
+  75%     26
+  80%     27
+  90%     29
+  95%     31
+  98%     34
+  99%     37
+ 100%     47 (longest request)
+
+--- stderr ---
+Completed 5000 requests
+Completed 10000 requests
+Completed 15000 requests
+Completed 20000 requests
+Completed 25000 requests
+Completed 30000 requests
+Completed 35000 requests
+Completed 40000 requests
+Finished 40828 requests
+
+
+===== 2026-07-25T19:31:25.872284+00:00 limited/python GET /health run2 =====
+cmd: ab -t 10 -c 100 -k http://127.0.0.1:8000/health
+rps: 4120.36
+file: results/20260725_222930/runs/limited_python_get_health_run2_20260725T193125Z.txt
+Requests per second:    4120.36
+This is ApacheBench, Version 2.3 <$Revision: 1879490 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        uvicorn
+Server Hostname:        127.0.0.1
+Server Port:            8000
+
+Document Path:          /health
+Document Length:        2 bytes
+
+Concurrency Level:      100
+Time taken for tests:   10.000 seconds
+Complete requests:      41204
+Failed requests:        0
+Keep-Alive requests:    0
+Total transferred:      5562540 bytes
+HTML transferred:       82408 bytes
+Requests per second:    4120.36 [#/sec] (mean)
+Time per request:       24.270 [ms] (mean)
+Time per request:       0.243 [ms] (mean, across all concurrent requests)
+Transfer rate:          543.21 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       2
+Processing:     2   24   3.2     23      35
+Waiting:        1   24   3.2     23      35
+Total:          4   24   3.2     23      35
+
+Percentage of the requests served within a certain time (ms)
+  50%     23
+  66%     25
+  75%     26
+  80%     27
+  90%     29
+  95%     31
+  98%     32
+  99%     33
+ 100%     35 (longest request)
+
+--- stderr ---
+Completed 5000 requests
+Completed 10000 requests
+Completed 15000 requests
+Completed 20000 requests
+Completed 25000 requests
+Completed 30000 requests
+Completed 35000 requests
+Completed 40000 requests
+Finished 41204 requests
+
+
+===== 2026-07-25T19:31:35.893651+00:00 limited/python GET /health run3 =====
+cmd: ab -t 10 -c 100 -k http://127.0.0.1:8000/health
+rps: 3671.23
+file: results/20260725_222930/runs/limited_python_get_health_run3_20260725T193135Z.txt
+Requests per second:    3671.23
+This is ApacheBench, Version 2.3 <$Revision: 1879490 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        uvicorn
+Server Hostname:        127.0.0.1
+Server Port:            8000
+
+Document Path:          /health
+Document Length:        2 bytes
+
+Concurrency Level:      100
+Time taken for tests:   10.000 seconds
+Complete requests:      36713
+Failed requests:        0
+Keep-Alive requests:    0
+Total transferred:      4956255 bytes
+HTML transferred:       73426 bytes
+Requests per second:    3671.23 [#/sec] (mean)
+Time per request:       27.239 [ms] (mean)
+Time per request:       0.272 [ms] (mean, across all concurrent requests)
+Transfer rate:          484.00 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       2
+Processing:     1   27  55.8     23    1095
+Waiting:        1   27  55.8     23    1095
+Total:          2   27  55.8     24    1095
+
+Percentage of the requests served within a certain time (ms)
+  50%     24
+  66%     25
+  75%     26
+  80%     27
+  90%     28
+  95%     30
+  98%     32
+  99%     33
+ 100%   1095 (longest request)
+
+--- stderr ---
+Completed 5000 requests
+Completed 10000 requests
+Completed 15000 requests
+Completed 20000 requests
+Completed 25000 requests
+Completed 30000 requests
+Completed 35000 requests
+Finished 36713 requests
+
+
+===== 2026-07-25T19:31:38.898008+00:00 limited/python POST /goods warmup =====
+cmd: ab -t 2 -c 100 -k -p /home/user/pet/language-perf-check/bench/payloads/create_good.json -T application/json http://127.0.0.1:8000/goods
+rps: 348.89
+file: results/20260725_222930/runs/limited_python_post_goods_warmup_20260725T193138Z.txt
+Requests per second:    348.89
+This is ApacheBench, Version 2.3 <$Revision: 1879490 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        uvicorn
+Server Hostname:        127.0.0.1
+Server Port:            8000
+
+Document Path:          /goods
+Document Length:        2 bytes
+
+Concurrency Level:      100
+Time taken for tests:   2.001 seconds
+Complete requests:      698
+Failed requests:        0
+Keep-Alive requests:    0
+Total transferred:      97720 bytes
+Total body sent:        181716
+HTML transferred:       1396 bytes
+Requests per second:    348.89 [#/sec] (mean)
+Time per request:       286.619 [ms] (mean)
+Time per request:       2.866 [ms] (mean, across all concurrent requests)
+Transfer rate:          47.70 [Kbytes/sec] received
+                        88.70 kb/s sent
+                        136.40 kb/s total
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.3      0       1
+Processing:    17  276 487.3     82    1482
+Waiting:       17  275 485.1     82    1481
+Total:         18  276 487.6     82    1482
+
+Percentage of the requests served within a certain time (ms)
+  50%     82
+  66%     86
+  75%     87
+  80%     88
+  90%   1464
+  95%   1471
+  98%   1474
+  99%   1476
+ 100%   1482 (longest request)
+
+--- stderr ---
+Finished 698 requests
+
+
+===== 2026-07-25T19:31:49.495905+00:00 limited/python POST /goods run1 =====
+cmd: ab -t 10 -c 100 -k -p /home/user/pet/language-perf-check/bench/payloads/create_good.json -T application/json http://127.0.0.1:8000/goods
+rps: 1175.69
+file: results/20260725_222930/runs/limited_python_post_goods_run1_20260725T193149Z.txt
+Requests per second:    1175.69
+This is ApacheBench, Version 2.3 <$Revision: 1879490 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        uvicorn
+Server Hostname:        127.0.0.1
+Server Port:            8000
+
+Document Path:          /goods
+Document Length:        2 bytes
+
+Concurrency Level:      100
+Time taken for tests:   10.000 seconds
+Complete requests:      11757
+Failed requests:        0
+Keep-Alive requests:    0
+Total transferred:      1645980 bytes
+Total body sent:        2702712
+HTML transferred:       23514 bytes
+Requests per second:    1175.69 [#/sec] (mean)
+Time per request:       85.056 [ms] (mean)
+Time per request:       0.851 [ms] (mean, across all concurrent requests)
+Transfer rate:          160.74 [Kbytes/sec] received
+                        263.93 kb/s sent
+                        424.67 kb/s total
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     5   85   9.6     83     122
+Waiting:        4   84   9.6     83     122
+Total:          5   85   9.6     83     122
+
+Percentage of the requests served within a certain time (ms)
+  50%     83
+  66%     86
+  75%     89
+  80%     91
+  90%     97
+  95%    102
+  98%    110
+  99%    114
+ 100%    122 (longest request)
+
+--- stderr ---
+Completed 5000 requests
+Completed 10000 requests
+Finished 11757 requests
+
+
+===== 2026-07-25T19:31:59.997732+00:00 limited/python POST /goods run2 =====
+cmd: ab -t 10 -c 100 -k -p /home/user/pet/language-perf-check/bench/payloads/create_good.json -T application/json http://127.0.0.1:8000/goods
+rps: 1117.79
+file: results/20260725_222930/runs/limited_python_post_goods_run2_20260725T193159Z.txt
+Requests per second:    1117.79
+This is ApacheBench, Version 2.3 <$Revision: 1879490 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        uvicorn
+Server Hostname:        127.0.0.1
+Server Port:            8000
+
+Document Path:          /goods
+Document Length:        2 bytes
+
+Concurrency Level:      100
+Time taken for tests:   10.011 seconds
+Complete requests:      11190
+Failed requests:        0
+Keep-Alive requests:    0
+Total transferred:      1570660 bytes
+Total body sent:        2573436
+HTML transferred:       22438 bytes
+Requests per second:    1117.79 [#/sec] (mean)
+Time per request:       89.462 [ms] (mean)
+Time per request:       0.895 [ms] (mean, across all concurrent requests)
+Transfer rate:          153.22 [Kbytes/sec] received
+                        251.04 kb/s sent
+                        404.26 kb/s total
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     5   89  59.5     80     494
+Waiting:        3   89  59.2     80     493
+Total:          5   89  59.5     80     494
+
+Percentage of the requests served within a certain time (ms)
+  50%     80
+  66%     83
+  75%     85
+  80%     87
+  90%     95
+  95%    105
+  98%    416
+  99%    449
+ 100%    494 (longest request)
+
+--- stderr ---
+Completed 5000 requests
+Completed 10000 requests
+Finished 11190 requests
+
+
+===== 2026-07-25T19:32:10.518017+00:00 limited/python POST /goods run3 =====
+cmd: ab -t 10 -c 100 -k -p /home/user/pet/language-perf-check/bench/payloads/create_good.json -T application/json http://127.0.0.1:8000/goods
+rps: 1063.07
+file: results/20260725_222930/runs/limited_python_post_goods_run3_20260725T193210Z.txt
+Requests per second:    1063.07
+This is ApacheBench, Version 2.3 <$Revision: 1879490 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        uvicorn
+Server Hostname:        127.0.0.1
+Server Port:            8000
+
+Document Path:          /goods
+Document Length:        2 bytes
+
+Concurrency Level:      100
+Time taken for tests:   10.000 seconds
+Complete requests:      10631
+Failed requests:        0
+Keep-Alive requests:    0
+Total transferred:      1488760 bytes
+Total body sent:        2446440
+HTML transferred:       21268 bytes
+Requests per second:    1063.07 [#/sec] (mean)
+Time per request:       94.067 [ms] (mean)
+Time per request:       0.941 [ms] (mean, across all concurrent requests)
+Transfer rate:          145.38 [Kbytes/sec] received
+                        238.90 kb/s sent
+                        384.29 kb/s total
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.2      0       2
+Processing:    18   93 105.5     81    1182
+Waiting:       16   93 105.5     81    1181
+Total:         18   94 105.5     81    1182
+
+Percentage of the requests served within a certain time (ms)
+  50%     81
+  66%     87
+  75%     92
+  80%     94
+  90%    105
+  95%    116
+  98%    124
+  99%    139
+ 100%   1182 (longest request)
+
+--- stderr ---
+Completed 5000 requests
+Completed 10000 requests
+Finished 10631 requests
+

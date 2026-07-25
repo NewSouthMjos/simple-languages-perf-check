@@ -1,0 +1,68 @@
+timestamp: 2026-07-25T19:31:15.849814+00:00
+language: python
+mode: limited
+endpoint: GET /health
+kind: run1
+ab_command: ab -t 10 -c 100 -k http://127.0.0.1:8000/health
+ab_params: -t 10 -c 100 -k
+rps: 4082.8
+exit_code: 0
+rps_line: Requests per second:    4082.80
+
+--- stdout ---
+This is ApacheBench, Version 2.3 <$Revision: 1879490 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        uvicorn
+Server Hostname:        127.0.0.1
+Server Port:            8000
+
+Document Path:          /health
+Document Length:        2 bytes
+
+Concurrency Level:      100
+Time taken for tests:   10.000 seconds
+Complete requests:      40828
+Failed requests:        0
+Keep-Alive requests:    0
+Total transferred:      5511780 bytes
+HTML transferred:       81656 bytes
+Requests per second:    4082.80 [#/sec] (mean)
+Time per request:       24.493 [ms] (mean)
+Time per request:       0.245 [ms] (mean, across all concurrent requests)
+Transfer rate:          538.26 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       2
+Processing:     8   24   3.7     23      46
+Waiting:        8   24   3.7     23      46
+Total:          8   24   3.7     23      47
+
+Percentage of the requests served within a certain time (ms)
+  50%     23
+  66%     25
+  75%     26
+  80%     27
+  90%     29
+  95%     31
+  98%     34
+  99%     37
+ 100%     47 (longest request)
+
+
+--- stderr ---
+Completed 5000 requests
+Completed 10000 requests
+Completed 15000 requests
+Completed 20000 requests
+Completed 25000 requests
+Completed 30000 requests
+Completed 35000 requests
+Completed 40000 requests
+Finished 40828 requests
+
