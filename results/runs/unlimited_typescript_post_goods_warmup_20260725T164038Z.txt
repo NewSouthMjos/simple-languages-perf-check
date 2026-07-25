@@ -1,0 +1,63 @@
+timestamp: 2026-07-25T16:40:38.735741+00:00
+language: typescript
+mode: unlimited
+endpoint: POST /goods
+kind: warmup
+ab_command: ab -t 2 -c 100 -k -p /home/user/pet/language-perf-check/bench/payloads/create_good.json -T application/json http://127.0.0.1:8000/goods
+ab_params: -t 2 -c 100 -k
+rps: 390.48
+exit_code: 0
+rps_line: Requests per second:    390.48
+
+--- stdout ---
+This is ApacheBench, Version 2.3 <$Revision: 1879490 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            8000
+
+Document Path:          /goods
+Document Length:        2 bytes
+
+Concurrency Level:      100
+Time taken for tests:   2.003 seconds
+Complete requests:      782
+Failed requests:        0
+Keep-Alive requests:    782
+Total transferred:      114172 bytes
+Total body sent:        201096
+HTML transferred:       1564 bytes
+Requests per second:    390.48 [#/sec] (mean)
+Time per request:       256.092 [ms] (mean)
+Time per request:       2.561 [ms] (mean, across all concurrent requests)
+Transfer rate:          55.67 [Kbytes/sec] received
+                        98.06 kb/s sent
+                        153.74 kb/s total
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    1   1.8      0       9
+Processing:   115  223 120.2    181     617
+Waiting:      115  223 120.2    181     617
+Total:        115  224 121.8    181     622
+
+Percentage of the requests served within a certain time (ms)
+  50%    181
+  66%    202
+  75%    217
+  80%    227
+  90%    469
+  95%    571
+  98%    579
+  99%    613
+ 100%    622 (longest request)
+
+
+--- stderr ---
+Finished 782 requests
+

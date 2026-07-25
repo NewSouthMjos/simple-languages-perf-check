@@ -1,0 +1,13 @@
+services:
+  python:
+    cpus: "1.0"
+    mem_limit: 512m
+  typescript:
+    cpus: "1.0"
+    mem_limit: 512m
+  csharp:
+    cpus: "1.0"
+    mem_limit: 512m
+  rust:
+    cpus: "1.0"
+    mem_limit: 512m

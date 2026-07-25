@@ -1,0 +1,64 @@
+timestamp: 2026-07-25T17:12:46.427256+00:00
+language: python
+mode: limited
+endpoint: POST /goods
+kind: run3
+ab_command: ab -t 10 -c 100 -k -p /home/user/pet/language-perf-check/bench/payloads/create_good.json -T application/json http://127.0.0.1:8000/goods
+ab_params: -t 10 -c 100 -k
+rps: 946.81
+exit_code: 0
+rps_line: Requests per second:    946.81
+
+--- stdout ---
+This is ApacheBench, Version 2.3 <$Revision: 1879490 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        uvicorn
+Server Hostname:        127.0.0.1
+Server Port:            8000
+
+Document Path:          /goods
+Document Length:        2 bytes
+
+Concurrency Level:      100
+Time taken for tests:   10.001 seconds
+Complete requests:      9469
+Failed requests:        0
+Keep-Alive requests:    0
+Total transferred:      1325660 bytes
+Total body sent:        2181504
+HTML transferred:       18938 bytes
+Requests per second:    946.81 [#/sec] (mean)
+Time per request:       105.618 [ms] (mean)
+Time per request:       1.056 [ms] (mean, across all concurrent requests)
+Transfer rate:          129.45 [Kbytes/sec] received
+                        213.02 kb/s sent
+                        342.46 kb/s total
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       2
+Processing:     6  105  30.0     97     494
+Waiting:        4  105  29.9     97     493
+Total:          6  105  30.0     97     495
+
+Percentage of the requests served within a certain time (ms)
+  50%     97
+  66%    105
+  75%    111
+  80%    115
+  90%    130
+  95%    149
+  98%    180
+  99%    229
+ 100%    495 (longest request)
+
+
+--- stderr ---
+Completed 5000 requests
+Finished 9469 requests
+

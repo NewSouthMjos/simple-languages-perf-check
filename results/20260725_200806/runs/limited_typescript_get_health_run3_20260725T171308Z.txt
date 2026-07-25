@@ -1,0 +1,70 @@
+timestamp: 2026-07-25T17:13:08.428177+00:00
+language: typescript
+mode: limited
+endpoint: GET /health
+kind: run3
+ab_command: ab -t 10 -c 100 -k http://127.0.0.1:8000/health
+ab_params: -t 10 -c 100 -k
+rps: 19068.58
+exit_code: 0
+rps_line: Requests per second:    19068.58
+
+--- stdout ---
+This is ApacheBench, Version 2.3 <$Revision: 1879490 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            8000
+
+Document Path:          /health
+Document Length:        2 bytes
+
+Concurrency Level:      100
+Time taken for tests:   2.622 seconds
+Complete requests:      50000
+Failed requests:        0
+Keep-Alive requests:    0
+Total transferred:      5850000 bytes
+HTML transferred:       100000 bytes
+Requests per second:    19068.58 [#/sec] (mean)
+Time per request:       5.244 [ms] (mean)
+Time per request:       0.052 [ms] (mean, across all concurrent requests)
+Transfer rate:          2178.73 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.4      0       4
+Processing:     0    5   3.8      4      33
+Waiting:        0    5   3.8      3      33
+Total:          0    5   3.8      4      35
+
+Percentage of the requests served within a certain time (ms)
+  50%      4
+  66%      6
+  75%      7
+  80%      8
+  90%     10
+  95%     13
+  98%     16
+  99%     18
+ 100%     35 (longest request)
+
+
+--- stderr ---
+Completed 5000 requests
+Completed 10000 requests
+Completed 15000 requests
+Completed 20000 requests
+Completed 25000 requests
+Completed 30000 requests
+Completed 35000 requests
+Completed 40000 requests
+Completed 45000 requests
+Completed 50000 requests
+Finished 50000 requests
+

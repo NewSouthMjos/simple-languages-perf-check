@@ -1,0 +1,70 @@
+timestamp: 2026-07-25T17:03:34.242107+00:00
+language: csharp
+mode: limited
+endpoint: POST /goods
+kind: run2
+ab_command: ab -t 10 -c 100 -k -p /home/user/pet/language-perf-check/bench/payloads/create_good.json -T application/json http://127.0.0.1:8000/goods
+ab_params: -t 10 -c 100 -k
+rps: 3495.98
+exit_code: 0
+rps_line: Requests per second:    3495.98
+
+--- stdout ---
+This is ApacheBench, Version 2.3 <$Revision: 1879490 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Kestrel
+Server Hostname:        127.0.0.1
+Server Port:            8000
+
+Document Path:          /goods
+Document Length:        2 bytes
+
+Concurrency Level:      100
+Time taken for tests:   10.024 seconds
+Complete requests:      35043
+Failed requests:        0
+Keep-Alive requests:    35043
+Total transferred:      5747052 bytes
+Total body sent:        8012604
+HTML transferred:       70086 bytes
+Requests per second:    3495.98 [#/sec] (mean)
+Time per request:       28.604 [ms] (mean)
+Time per request:       0.286 [ms] (mean, across all concurrent requests)
+Transfer rate:          559.90 [Kbytes/sec] received
+                        780.62 kb/s sent
+                        1340.52 kb/s total
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     2   28  56.4     18    1028
+Waiting:        2   28  56.4     18    1028
+Total:          2   28  56.4     18    1028
+
+Percentage of the requests served within a certain time (ms)
+  50%     18
+  66%     22
+  75%     37
+  80%     41
+  90%     63
+  95%     74
+  98%     84
+  99%     86
+ 100%   1028 (longest request)
+
+
+--- stderr ---
+Completed 5000 requests
+Completed 10000 requests
+Completed 15000 requests
+Completed 20000 requests
+Completed 25000 requests
+Completed 30000 requests
+Completed 35000 requests
+Finished 35043 requests
+

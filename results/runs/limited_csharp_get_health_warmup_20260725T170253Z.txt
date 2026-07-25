@@ -1,0 +1,65 @@
+timestamp: 2026-07-25T17:02:53.262355+00:00
+language: csharp
+mode: limited
+endpoint: GET /health
+kind: warmup
+ab_command: ab -t 2 -c 100 -k http://127.0.0.1:8000/health
+ab_params: -t 2 -c 100 -k
+rps: 12544.85
+exit_code: 0
+rps_line: Requests per second:    12544.85
+
+--- stdout ---
+This is ApacheBench, Version 2.3 <$Revision: 1879490 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Kestrel
+Server Hostname:        127.0.0.1
+Server Port:            8000
+
+Document Path:          /health
+Document Length:        2 bytes
+
+Concurrency Level:      100
+Time taken for tests:   2.014 seconds
+Complete requests:      25262
+Failed requests:        0
+Keep-Alive requests:    25262
+Total transferred:      4016658 bytes
+HTML transferred:       50524 bytes
+Requests per second:    12544.85 [#/sec] (mean)
+Time per request:       7.971 [ms] (mean)
+Time per request:       0.080 [ms] (mean, across all concurrent requests)
+Transfer rate:          1947.88 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.0      0       1
+Processing:     0    8  15.0      3     113
+Waiting:        0    8  15.0      3     113
+Total:          0    8  15.0      3     113
+
+Percentage of the requests served within a certain time (ms)
+  50%      3
+  66%      4
+  75%      6
+  80%      7
+  90%     11
+  95%     48
+  98%     67
+  99%     71
+ 100%    113 (longest request)
+
+
+--- stderr ---
+Completed 5000 requests
+Completed 10000 requests
+Completed 15000 requests
+Completed 20000 requests
+Completed 25000 requests
+Finished 25262 requests
+

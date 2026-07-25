@@ -1,0 +1,51 @@
+================================================================================
+TS POST /goods FIX + REBENCH — LIVE LOG
+Started: 2026-07-25T19:42:23+03:00
+Plan:
+  1. Inspect apps/typescript (Bun/Hono/Zod/Drizzle) for pool/concurrency hang
+  2. Fix POST /goods for ~100 concurrent requests
+  3. Smoke test via docker compose --profile typescript
+  4. Rebench: uv run bench/run.py --languages typescript
+  5. Report RPS from RESULTS.md
+================================================================================
+=== STEP: Inspect TypeScript app ===
+2026-07-25T19:42:23+03:00
+total 24
+drwxr-xr-x 3 root root 4096 Jul 25 18:40 .
+drwxr-xr-x 6 root root 4096 Jul 25 18:40 ..
+-rw-r--r-- 1 root root  168 Jul 25 18:40 Dockerfile
+-rw-r--r-- 1 root root  309 Jul 25 18:40 package.json
+drwxr-xr-x 3 root root 4096 Jul 25 18:40 src
+-rw-r--r-- 1 root root  231 Jul 25 18:40 tsconfig.json
+/home/user/pet/language-perf-check/apps/typescript/tsconfig.json
+/home/user/pet/language-perf-check/apps/typescript/package.json
+/home/user/pet/language-perf-check/apps/typescript/src/db/schema.ts
+/home/user/pet/language-perf-check/apps/typescript/src/index.ts
+/home/user/pet/language-perf-check/apps/typescript/Dockerfile
+=== STEP: Git history / prior TS state ===
+2026-07-25T19:43:29+03:00
+$ git -C /home/user/pet/language-perf-check log --oneline -15 -- apps/typescript
+fatal: not a git repository (or any of the parent directories): .git
+$ git -C /home/user/pet/language-perf-check diff HEAD -- apps/typescript
+error: Could not access 'HEAD'
+$ git -C /home/user/pet/language-perf-check show HEAD:apps/typescript/src/index.ts 2>&1 | head -80
+fatal: not a git repository (or any of the parent directories): .git
+=== STEP: Search agent transcripts for prior diagnosis ===
+2026-07-25T19:43:40+03:00
+76a6c0a7-8d98-4b1c-ae8a-35dcc7dc1561
+977e9db7-dea9-42e1-b884-44bf4ce4b561
+/home/user/.cursor/projects/home-user-pet-language-perf-check/agent-transcripts/977e9db7-dea9-42e1-b884-44bf4ce4b561/977e9db7-dea9-42e1-b884-44bf4ce4b561.jsonl
+/home/user/.cursor/projects/home-user-pet-language-perf-check/agent-transcripts/977e9db7-dea9-42e1-b884-44bf4ce4b561/subagents/914d127d-7cc0-4f06-b61c-78c65cfe0902.jsonl
+/home/user/.cursor/projects/home-user-pet-language-perf-check/agent-transcripts/977e9db7-dea9-42e1-b884-44bf4ce4b561/subagents/6d3d5617-0073-4b6f-86e5-30af8688d948.jsonl
+/home/user/.cursor/projects/home-user-pet-language-perf-check/agent-transcripts/977e9db7-dea9-42e1-b884-44bf4ce4b561/subagents/34ca4bb5-1322-4f23-ac84-96c30e1dc7b1.jsonl
+/home/user/.cursor/projects/home-user-pet-language-perf-check/agent-transcripts/76a6c0a7-8d98-4b1c-ae8a-35dcc7dc1561/76a6c0a7-8d98-4b1c-ae8a-35dcc7dc1561.jsonl
+/home/user/.cursor/projects/home-user-pet-language-perf-check/agent-transcripts/977e9db7-dea9-42e1-b884-44bf4ce4b561/subagents/f2255465-a268-4e01-9c91-0fcb5eadebd1.jsonl
+/home/user/.cursor/projects/home-user-pet-language-perf-check/agent-transcripts/977e9db7-dea9-42e1-b884-44bf4ce4b561/subagents/bf8da3b7-2ef5-41fe-bbdd-876acbfc47bd.jsonl
+/home/user/.cursor/projects/home-user-pet-language-perf-check/agent-transcripts/977e9db7-dea9-42e1-b884-44bf4ce4b561/subagents/08562ca0-f4aa-4669-b026-32ba5b50b7a4.jsonl
+/home/user/.cursor/projects/home-user-pet-language-perf-check/agent-transcripts/977e9db7-dea9-42e1-b884-44bf4ce4b561/subagents/6c834b6d-0c1f-4081-86ff-a775b4e2e715.jsonl
+/home/user/.cursor/projects/home-user-pet-language-perf-check/agent-transcripts/977e9db7-dea9-42e1-b884-44bf4ce4b561/subagents/c310c819-ecc1-4024-9ab2-932b8ddc58bc.jsonl
+=== STEP: Check running docker / ports ===
+2026-07-25T19:43:44+03:00
+$ docker ps -a --format 'table {{.Names}}\t{{.Status}}\t{{.Ports}}'
+Cannot connect to the Docker daemon at unix:///var/run/docker.sock. Is the docker daemon running?
+$ ss -ltnp | grep -E ':8000|:5432' || true

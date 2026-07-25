@@ -1,0 +1,68 @@
+timestamp: 2026-07-25T16:06:03.639308+00:00
+language: rust
+mode: limited
+endpoint: GET /health
+kind: warmup
+ab_command: ab -t 2 -c 100 -k http://127.0.0.1:8000/health
+ab_params: -t 2 -c 100 -k
+rps: 20189.03
+exit_code: 0
+rps_line: Requests per second:    20189.03
+
+--- stdout ---
+This is ApacheBench, Version 2.3 <$Revision: 1879490 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            8000
+
+Document Path:          /health
+Document Length:        2 bytes
+
+Concurrency Level:      100
+Time taken for tests:   2.000 seconds
+Complete requests:      40379
+Failed requests:        0
+Keep-Alive requests:    40379
+Total transferred:      5733818 bytes
+HTML transferred:       80758 bytes
+Requests per second:    20189.03 [#/sec] (mean)
+Time per request:       4.953 [ms] (mean)
+Time per request:       0.050 [ms] (mean, across all concurrent requests)
+Transfer rate:          2799.65 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.3      0       8
+Processing:     0    5   6.9      4     176
+Waiting:        0    5   6.9      4     176
+Total:          0    5   7.1      4     180
+
+Percentage of the requests served within a certain time (ms)
+  50%      4
+  66%      4
+  75%      5
+  80%      5
+  90%      8
+  95%     14
+  98%     17
+  99%     20
+ 100%    180 (longest request)
+
+
+--- stderr ---
+Completed 5000 requests
+Completed 10000 requests
+Completed 15000 requests
+Completed 20000 requests
+Completed 25000 requests
+Completed 30000 requests
+Completed 35000 requests
+Completed 40000 requests
+Finished 40379 requests
+
