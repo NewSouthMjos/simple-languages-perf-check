@@ -24,7 +24,7 @@ PAYLOAD = ROOT / "bench" / "payloads" / "create_good.json"
 RESULTS_DIR = ROOT / "results"
 RUN_STAMP_FMT = "%Y%m%d_%H%M%S"
 
-LANGUAGES = ("python", "typescript", "csharp", "rust")
+LANGUAGES = ("python", "python_v2", "typescript", "csharp", "rust")
 MODES = ("unlimited", "limited")
 BASE_URL = "http://127.0.0.1:8000"
 HEALTH_URL = f"{BASE_URL}/health"
@@ -161,7 +161,8 @@ def print_network_not_found_diagnostic(*, what: str, cmd: list[str]) -> None:
         "         stop/down/up cycles on Docker Desktop / WSL2)\n"
         "  recovery:\n"
         f"    docker compose -p {COMPOSE_PROJECT} -f {COMPOSE_BASE} "
-        "--profile python --profile typescript --profile csharp --profile rust "
+        "--profile python --profile python_v2 --profile typescript "
+        "--profile csharp --profile rust "
         "down --remove-orphans\n"
         "    docker container prune -f\n"
         f"    docker network prune -f  # or remove stale {COMPOSE_PROJECT}_default\n"

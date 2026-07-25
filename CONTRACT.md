@@ -53,6 +53,7 @@ ORMs may declare equivalent schemas in code for typed inserts only — they must
 | Language   | Stack                                                                 |
 |------------|-----------------------------------------------------------------------|
 | Python     | FastAPI + Pydantic + SQLAlchemy 2.0 Core (async + asyncpg) + uvicorn (1 worker) |
+| Python_v2  | Starlette + msgspec + raw asyncpg + Granian/uvloop (1 worker, 1 runtime thread); no SQLAlchemy |
 | TypeScript | Bun + Hono + Zod + Drizzle (insert only; no drizzle-kit migrate)      |
 | C#         | .NET 8 Minimal APIs + FluentValidation + Dapper + Npgsql              |
 | Rust       | Axum + Serde + validator + SQLx runtime `query` (not `query!`); release build |

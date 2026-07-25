@@ -2,6 +2,9 @@ services:
   python:
     cpus: "1.0"
     mem_limit: 512m
+  python_v2:
+    cpus: "1.0"
+    mem_limit: 512m
   typescript:
     cpus: "1.0"
     mem_limit: 512m

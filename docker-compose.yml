@@ -29,6 +29,17 @@ services:
       postgres:
         condition: service_healthy
 
+  python_v2:
+    profiles: ["python_v2"]
+    build: ./apps/python_v2
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: postgres://bench:bench@postgres:5432/bench
+    depends_on:
+      postgres:
+        condition: service_healthy
+
   typescript:
     profiles: ["typescript"]
     build: ./apps/typescript

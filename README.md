@@ -25,6 +25,7 @@ language-perf-check/
 | Profile      | Build context      |
 |--------------|--------------------|
 | `python`     | `./apps/python`    |
+| `python_v2`  | `./apps/python_v2` |
 | `typescript` | `./apps/typescript`|
 | `csharp`     | `./apps/csharp`    |
 | `rust`       | `./apps/rust`      |
@@ -47,13 +48,13 @@ uv run bench/run.py -l python,typescript -m unlimited
 
 Flags:
 
-- `-l` / `--languages` — comma-separated subset of `python`, `typescript`, `csharp`, `rust` (default: all)
+- `-l` / `--languages` — comma-separated subset of `python`, `python_v2`, `typescript`, `csharp`, `rust` (default: all)
 - `-m` / `--modes` — comma-separated subset of `unlimited`, `limited` (default: both)
 
 The harness runs **sequentially** across selected modes × languages:
 
 1. Modes: `unlimited`, then `limited` (app `cpus: "1.0"` + `mem_limit: 512m` via `bench/compose.limited.yml`; Postgres unlimited)
-2. Languages: `python`, `typescript`, `csharp`, `rust` (one Compose profile at a time on host port `8000`)
+2. Languages: `python`, `python_v2`, `typescript`, `csharp`, `rust` (one Compose profile at a time on host port `8000`)
 
 Per language × mode:
 

@@ -18,6 +18,6 @@ def create_engine() -> AsyncEngine:
         pool_size=100,
         max_overflow=0,
         pool_timeout=5,
-        pool_pre_ping=True,
+        pool_pre_ping=False,
         connect_args={"ssl": False},
     )
